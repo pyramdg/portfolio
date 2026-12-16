@@ -1,8 +1,9 @@
-# Portfólio — Gilson Lourenço da Silva
+# Portfólio / Portfolio — Gilson Lourenço da Silva
 
-Código-fonte do meu portfólio técnico, estruturado em arquitetura estática modular (HTML5 semântico, CSS modular com design tokens, JavaScript vanilla e catálogo em JSON), com deploy direto no GitHub Pages.
+Código-fonte do meu portfólio técnico bilíngue (**PT-BR / EN**), estruturado em arquitetura estática modular (HTML5 semântico, CSS modular com design tokens, JavaScript vanilla e catálogo em JSON), com deploy direto no GitHub Pages.
 
-🔗 **Acesse online:** [pyramdg.github.io/portfolio](https://pyramdg.github.io/portfolio/)
+🔗 **Acesse online (PT-BR):** [pyramdg.github.io/portfolio](https://pyramdg.github.io/portfolio/)  
+🌐 **English version:** [pyramdg.github.io/portfolio/?lang=en](https://pyramdg.github.io/portfolio/?lang=en)
 
 ## Estrutura do Projeto
 
@@ -13,11 +14,11 @@ portfolio/
 ├── LICENSE
 ├── assets/
 │   ├── pmca-dashboard.png
-│   ├── cadastro-usuarios.png
-│   └── dashboard-powerbi.png
+│   └── cadastro-usuarios.png
 ├── data/
 │   └── portfolio.json
 ├── scripts/
+│   ├── i18n.js
 │   └── main.js
 └── styles/
     ├── tokens.css
@@ -27,10 +28,10 @@ portfolio/
 
 ## Destaques Técnicos
 
-- **Zero Base64 inline:** imagens otimizadas em `assets/` com `loading="lazy"` e `decoding="async"`.
-- **Tema claro/escuro:** persistência via `localStorage` e detecção automática de `prefers-color-scheme`.
-- **Navegação acessível:** menu mobile responsivo, `skip-link`, `aria-current`, suporte a `prefers-reduced-motion` e `prefers-contrast`.
-- **Filtro de projetos:** filtragem por área (*Backend*, *IoT*, *Dados & ML*, *Redes & Segurança*).
+- **Bilíngue (PT-BR / EN):** alternância instantânea via botão `PT | EN` (com persistência em `localStorage` e suporte a `?lang=en`).
+- **Acessibilidade (WCAG AA):** contraste corrigido em temas claro e escuro, navegação por teclado (`ArrowUp`/`ArrowDown`/`Home`/`End`) no explorador de camadas, `aria-pressed` nos filtros e `aria-live` para leitores de tela.
+- **Zero Base64 inline:** imagens otimizadas em `assets/` com `width`/`height` explícitos, `loading="lazy"` e `decoding="async"`.
+- **SEO & Metadados:** `canonical`, `Person` JSON-LD, Open Graph, Twitter Cards e favicon SVG inline.
 
 ## Contato
 
