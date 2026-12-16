@@ -34,7 +34,6 @@ portfolio/
 
 ## Contato
 
-- **E-mail:** gilsonlourenco946@gmail.com
 - **LinkedIn:** [linkedin.com/in/gilson-l-619692320](https://www.linkedin.com/in/gilson-l-619692320/)
 - **GitHub:** [github.com/pyramdg](https://github.com/pyramdg)
 - **Credly:** [credly.com/users/gilson-lourenco-da-silva](https://www.credly.com/users/gilson-lourenco-da-silva)
