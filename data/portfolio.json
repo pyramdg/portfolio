@@ -14,6 +14,12 @@
   },
   "badges": [
     {
+      "year": "dez/2026",
+      "title": "CCNA: Introduction to Networks",
+      "issuer": "Cisco",
+      "url": "https://www.credly.com/badges/0c897e83-3345-4955-9d21-a518871f8c10"
+    },
+    {
       "year": "nov/2026",
       "title": "Data Science Essentials With Python",
       "issuer": "Cisco",
@@ -114,11 +120,11 @@
       "title": "Infraestrutura, Defesa de Rede e Suporte de TI",
       "problem": "Construir base técnica consistente em redes, diagnóstico de hardware e defesa cibernética para atuar em suporte, infraestrutura ou segurança.",
       "solution": "Formação prática na Cisco Networking Academy (IT Essentials 7, CCNA 1 e CyberOps Associate) somada às trilhas de Network Defense e Ethical Hacker: TCP/IP, modelo OSI, firewalls, controle de acesso e monitoramento de ameaças.",
-      "result": "210 horas de formação Cisco e 5 badges verificados no Credly em 2026, aplicados no suporte técnico e na segurança de projetos conectados.",
+      "result": "210 horas de formação Cisco e 6 badges verificados no Credly em 2026, aplicados no suporte técnico e na segurança de projetos conectados.",
       "facts": [
         { "label": "Redes", "value": "TCP/IP, OSI, Switches, Roteadores" },
         { "label": "Segurança", "value": "Firewalls, CyberOps, Ethical Hacking" },
-        { "label": "Certificações", "value": "210h Cisco e 5 Badges Credly" }
+        { "label": "Certificações", "value": "210h Cisco e 6 Badges Credly" }
       ],
       "links": [
         { "label": "Ver badges no Credly ↗", "url": "https://www.credly.com/users/gilson-lourenco-da-silva" }
