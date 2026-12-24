@@ -51,7 +51,7 @@
       "category": ["backend", "iot", "dados"],
       "kicker": "Sistema IoT e Backend (TCC)",
       "title": "PMCA: Plataforma de Monitoramento do Consumo de Água",
-      "image": "assets/pmca-dashboard.png",
+      "image": "assets/pmca-dashboard.jpg",
       "imageAlt": "Dashboard web do PMCA com consumo acumulado, vazão atual, média do dia e histórico de leituras do ESP32",
       "imageCaption": "Dashboard do PMCA com consumo acumulado, vazão atual, histórico e telemetria do ESP32.",
       "problem": "O desperdício de água em residências e pequenos negócios costuma passar despercebido por falta de acompanhamento do consumo em tempo real.",

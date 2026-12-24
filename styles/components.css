@@ -165,6 +165,42 @@
   gap: 14px;
 }
 
+.case-status-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sticker {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 6px 14px rgba(5, 100, 168, 0.22));
+  transition: transform 0.28s var(--ease-spring);
+}
+
+.sticker:hover {
+  transform: rotate(-8deg) scale(1.16);
+}
+
+.sticker-lg {
+  width: 64px;
+  height: 64px;
+}
+
+.contact-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.contact-head .contact-title {
+  margin-bottom: 0;
+}
+
 .status-pill {
   display: inline-flex;
   align-items: center;
@@ -245,9 +281,9 @@
 
 .case-image img {
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: top center;
+  max-height: 540px;
+  object-fit: contain;
+  background: var(--paper);
   transition: transform 0.8s var(--ease-spring);
 }
 

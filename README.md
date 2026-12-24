@@ -13,7 +13,7 @@ portfolio/
 ├── README.md
 ├── LICENSE
 ├── assets/
-│   ├── pmca-dashboard.png
+│   ├── pmca-dashboard.jpg
 │   └── cadastro-usuarios.png
 ├── data/
 │   └── portfolio.json
