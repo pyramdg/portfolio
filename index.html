@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/tokens.css?v=20261224">
   <link rel="stylesheet" href="styles/layout.css?v=20261224">
-  <link rel="stylesheet" href="styles/components.css?v=20261224b">
+  <link rel="stylesheet" href="styles/components.css?v=20261224c">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -212,11 +212,11 @@
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lblSolution">Solução</h4>
-                  <p data-i18n="c1Sol">Um ESP32 lê os pulsos do sensor YF-S201 e envia JSON via HTTPS para uma API em FastAPI, SQLAlchemy e PostgreSQL, com validação Pydantic, senhas em PBKDF2-SHA256, JWT HS256, hash SHA-256 nas API Keys e idempotência por event_id.</p>
+                  <p data-i18n="c1Sol">O protótipo integra o sensor de fluxo YF-S201 e um ESP32 (com portal Wi-Fi e fila offline no LittleFS) a uma API em FastAPI, SQLAlchemy e PostgreSQL na Railway, com HTTPS/TLS, PBKDF2-SHA256, JWT HS256, hash SHA-256 nas API Keys e idempotência por event_id.</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lblResult">Resultado</h4>
-                  <p data-i18n="c1Res">Protótipo funcional publicado na Railway, com portal Wi-Fi em LittleFS, fila offline de até 500 eventos, detecção online/offline e 25 testes automatizados nos fluxos da API.</p>
+                  <p data-i18n="c1Res">A solução funcionou de ponta a ponta em validação prática: o ESP32 enviou leituras reais para a API em FastAPI, os dados foram salvos sem duplicidade no PostgreSQL e exibidos no painel web (61,29 L em 276 leituras no ensaio), além de 25 testes automatizados aprovados.</p>
                 </div>
               </div>
 
@@ -263,7 +263,7 @@
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lblResult">Resultado</h4>
-                  <p data-i18n="c2Res">Base sólida de organização de código, rotas e validação de dados que serviu de alicerce para o desenvolvimento posterior do backend do PMCA.</p>
+                  <p data-i18n="c2Res">A aplicação funcionou conforme esperado, consolidando na prática a organização de rotas, views, models e validação de formulários que serviu de base para o backend do PMCA.</p>
                 </div>
               </div>
 
@@ -301,7 +301,7 @@
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lblResult">Resultado</h4>
-                  <p data-i18n="c3Res">10 cursos concluídos na trilha do DataCamp, 1 projeto prático entregue no DataLab e certificação Data Science Essentials With Python pela Cisco.</p>
+                  <p data-i18n="c3Res">Trilha concluída com 10 cursos no DataCamp, 1 projeto prático entregue no DataLab e certificação Data Science Essentials With Python pela Cisco.</p>
                 </div>
               </div>
 
@@ -340,7 +340,7 @@
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lblResult">Resultado</h4>
-                  <p data-i18n="c4Res">210 horas de formação Cisco e 6 badges verificados no Credly em 2026, aplicados no suporte técnico e na segurança de projetos conectados.</p>
+                  <p data-i18n="c4Res">Formação de 210 horas na Cisco Networking Academy e 6 badges verificados no Credly em 2026, aplicados diretamente na rotina de suporte técnico e na segurança dos projetos.</p>
                 </div>
               </div>
 
@@ -457,7 +457,7 @@
     </div>
   </div>
 
-  <script src="scripts/i18n.js?v=20261224d" defer></script>
+  <script src="scripts/i18n.js?v=20261224e" defer></script>
   <script src="scripts/main.js?v=20261224" defer></script>
 </body>
 </html>

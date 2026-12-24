@@ -187,33 +187,33 @@
 .sticker-hype {
   width: 44px;
   height: 44px;
-  top: -16px;
-  right: 16px;
-  transform: rotate(9deg);
+  bottom: -16px;
+  right: 20px;
+  transform: rotate(10deg);
 }
 
 .sticker-thinking {
   width: 38px;
   height: 38px;
-  bottom: -14px;
-  right: 20px;
-  transform: rotate(-6deg);
+  top: -15px;
+  right: 24px;
+  transform: rotate(-8deg);
 }
 
 .sticker-soldier {
   width: 42px;
   height: 42px;
-  top: -16px;
+  bottom: -16px;
   right: 22px;
-  transform: rotate(7deg);
+  transform: rotate(8deg);
 }
 
 .sticker-kiss {
   width: 34px;
   height: 34px;
-  top: 24px;
-  right: 28px;
-  transform: rotate(-8deg);
+  bottom: 24px;
+  right: 32px;
+  transform: rotate(-9deg);
 }
 
 .sticker:hover {
@@ -659,7 +659,7 @@
   .sticker-kiss {
     width: 30px;
     height: 30px;
-    top: 16px;
+    bottom: 16px;
     right: 16px;
   }
 }

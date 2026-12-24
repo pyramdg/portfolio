@@ -61,8 +61,8 @@
       "imageAlt": "Dashboard web do PMCA com consumo acumulado, vazão atual, média do dia e histórico de leituras do ESP32",
       "imageCaption": "Dashboard do PMCA com consumo acumulado, vazão atual, histórico e telemetria do ESP32.",
       "problem": "O desperdício de água em residências e pequenos negócios costuma passar despercebido por falta de acompanhamento do consumo em tempo real.",
-      "solution": "Um ESP32 lê os pulsos do sensor YF-S201 e envia JSON via HTTPS para uma API em FastAPI, SQLAlchemy e PostgreSQL, com validação Pydantic, senhas em PBKDF2-SHA256, JWT HS256, hash SHA-256 nas API Keys e idempotência por event_id.",
-      "result": "Protótipo funcional publicado na Railway, com portal Wi-Fi em LittleFS, fila offline de até 500 eventos, detecção online/offline e 25 testes automatizados nos fluxos da API.",
+      "solution": "O protótipo integra o sensor de fluxo YF-S201 e um ESP32 (com portal Wi-Fi e fila offline no LittleFS) a uma API em FastAPI, SQLAlchemy e PostgreSQL na Railway, com HTTPS/TLS, PBKDF2-SHA256, JWT HS256, hash SHA-256 nas API Keys e idempotência por event_id.",
+      "result": "A solução funcionou de ponta a ponta em validação prática: o ESP32 enviou leituras reais para a API em FastAPI, os dados foram salvos sem duplicidade no PostgreSQL e exibidos no painel web (61,29 L em 276 leituras no ensaio), além de 25 testes automatizados aprovados.",
       "facts": [
         { "label": "Hardware", "value": "ESP32, YF-S201, LittleFS (500 eventos)" },
         { "label": "Backend", "value": "FastAPI, SQLAlchemy, PostgreSQL" },
@@ -84,7 +84,7 @@
       "imageCaption": "Tela de cadastro de usuários com roteamento Django, validação de campos e Bootstrap 5.",
       "problem": "Consolidar na prática o funcionamento completo de uma aplicação web server-side, da configuração do ambiente até a persistência em banco relacional.",
       "solution": "Aplicação desenvolvida em Django seguindo a arquitetura MVT, com rotas, views, models via ORM, validação de formulários e templates estilizados com Bootstrap 5.",
-      "result": "Base sólida de organização de código, rotas e validação de dados que serviu de alicerce para o desenvolvimento posterior do backend do PMCA.",
+      "result": "A aplicação funcionou conforme esperado, consolidando na prática a organização de rotas, views, models e validação de formulários que serviu de base para o backend do PMCA.",
       "facts": [
         { "label": "Framework", "value": "Django (Python)" },
         { "label": "Frontend", "value": "HTML5, Bootstrap 5" },
