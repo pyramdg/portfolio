@@ -11,21 +11,18 @@
   var filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
   var filterStatus = document.getElementById('filter-status');
   var caseCards = Array.from(document.querySelectorAll('.case'));
-  var layerButtons = Array.from(document.querySelectorAll('.layer-btn'));
-  var layerDetail = document.getElementById('layer-detail');
 
   var dict = window.PORTFOLIO_I18N || {};
   var urlParams = new URLSearchParams(window.location.search);
   var initialLang = urlParams.get('lang') === 'en' ? 'en' : (localStorage.getItem('portfolio-lang') || 'pt-BR');
   if (!dict[initialLang]) initialLang = 'pt-BR';
   var currentLang = initialLang;
-  var currentLayer = 'iot';
 
   function getPack() {
     return dict[currentLang] || dict['pt-BR'];
   }
 
-  /* 1. Tema claro / escuro */
+  /* 1. Tema claro e escuro */
   function updateThemeLabel() {
     if (!themeButton) return;
     var pack = getPack();
@@ -45,64 +42,7 @@
     });
   }
 
-  /* 2. Renderização segura do painel de camadas (sem innerHTML) */
-  function renderLayerDetail(key) {
-    if (!layerDetail) return;
-    var pack = getPack();
-    var info = pack.layers[key];
-    if (!info) return;
-    currentLayer = key;
-
-    while (layerDetail.firstChild) {
-      layerDetail.removeChild(layerDetail.firstChild);
-    }
-    var strong = document.createElement('strong');
-    strong.textContent = info.label + ' ';
-    layerDetail.appendChild(strong);
-    layerDetail.appendChild(document.createTextNode(info.text));
-  }
-
-  function activateLayer(btn, focusTab) {
-    var key = btn.dataset.layer;
-    layerButtons.forEach(function (b) {
-      var active = b === btn;
-      b.classList.toggle('is-active', active);
-      b.setAttribute('aria-selected', String(active));
-      b.setAttribute('tabindex', active ? '0' : '-1');
-    });
-    if (layerDetail && btn.id) {
-      layerDetail.setAttribute('aria-labelledby', btn.id);
-    }
-    renderLayerDetail(key);
-    if (focusTab) btn.focus();
-  }
-
-  if (layerButtons.length && layerDetail) {
-    layerButtons.forEach(function (btn, idx) {
-      btn.addEventListener('click', function () {
-        activateLayer(btn, false);
-      });
-
-      btn.addEventListener('keydown', function (event) {
-        var nextIdx = null;
-        if (event.key === 'ArrowDown' || event.key === 'ArrowRight') {
-          nextIdx = (idx + 1) % layerButtons.length;
-        } else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') {
-          nextIdx = (idx - 1 + layerButtons.length) % layerButtons.length;
-        } else if (event.key === 'Home') {
-          nextIdx = 0;
-        } else if (event.key === 'End') {
-          nextIdx = layerButtons.length - 1;
-        }
-        if (nextIdx !== null) {
-          event.preventDefault();
-          activateLayer(layerButtons[nextIdx], true);
-        }
-      });
-    });
-  }
-
-  /* 3. Idioma PT-BR / EN */
+  /* 2. Idioma PT-BR e EN */
   function applyLanguage(lang) {
     if (!dict[lang]) return;
     currentLang = lang;
@@ -134,7 +74,6 @@
       langButton.setAttribute('title', pack.dynamic.langLabel);
     }
 
-    renderLayerDetail(currentLayer);
     updateThemeLabel();
   }
 
@@ -146,7 +85,7 @@
 
   applyLanguage(currentLang);
 
-  /* 4. Menu mobile */
+  /* 3. Menu mobile */
   function closeMobileNav() {
     if (!navMenu || !navToggle) return;
     navMenu.classList.remove('is-open');
@@ -179,7 +118,7 @@
     });
   }
 
-  /* 5. Barra de progresso */
+  /* 4. Barra de progresso */
   var progress = document.querySelector('.scroll-progress');
   function updateProgress() {
     if (!progress) return;
@@ -190,7 +129,7 @@
   window.addEventListener('scroll', updateProgress, { passive: true });
   updateProgress();
 
-  /* 6. Filtro de projetos */
+  /* 5. Filtro de projetos */
   if (filterButtons.length && caseCards.length) {
     filterButtons.forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -221,7 +160,7 @@
     });
   }
 
-  /* 7. Navegação ativa por seção (inclui fim da página para #contato) */
+  /* 6. Navegação ativa por seção */
   var sections = navLinks
     .map(function (link) {
       return document.querySelector(link.getAttribute('href'));
@@ -267,7 +206,7 @@
     );
   }
 
-  /* 8. Reveal ao rolar */
+  /* 7. Reveal ao rolar */
   var revealTargets = document.querySelectorAll(
     '.sec-head, .metric-card, .case, .skill-cell, .badge-card, .cert-row, .fact-list, .contact-title, .contact-sub, .contact-links'
   );
@@ -297,7 +236,7 @@
     });
   }
 
-  /* 9. Efeitos de ponteiro (desktop) */
+  /* 8. Efeitos de ponteiro (desktop) */
   var pointerLight = document.querySelector('.pointer-light');
   var finePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
 

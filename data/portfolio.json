@@ -2,9 +2,9 @@
   "profile": {
     "name": "Gilson Lourenço da Silva",
     "shortName": "Gilson Lourenço",
-    "role": "Técnico em Manutenção e Suporte em Informática | Python, Redes, Cibersegurança & Dados",
-    "location": "São Paulo, SP — Brasil",
-    "availability": "Estágio, Júnior ou Freelance em Desenvolvimento Backend (Python), Suporte Técnico, Redes, Cibersegurança, IoT ou Dados",
+    "role": "Técnico em Manutenção e Suporte em Informática | Python, Redes, Cibersegurança e Dados",
+    "location": "São Paulo, SP, Brasil",
+    "availability": "Estágio ou Júnior em TI (Backend Python, Suporte Técnico, Redes, Cibersegurança, IoT ou Dados)",
     "links": {
       "github": "https://github.com/pyramdg",
       "linkedin": "https://www.linkedin.com/in/gilson-l-619692320/",
@@ -49,23 +49,21 @@
       "id": "pmca",
       "number": "01",
       "category": ["backend", "iot", "dados"],
-      "kicker": "Sistema IoT & Backend · Trabalho de Conclusão de Curso",
-      "title": "PMCA — Plataforma de Monitoramento do Consumo de Água",
+      "kicker": "Sistema IoT e Backend (TCC)",
+      "title": "PMCA: Plataforma de Monitoramento do Consumo de Água",
       "image": "assets/pmca-dashboard.png",
       "imageAlt": "Dashboard web do PMCA com consumo acumulado, vazão atual, média do dia e histórico de leituras do ESP32",
-      "imageCaption": "Dashboard web do PMCA — consumo acumulado, vazão atual, histórico e telemetria segura do ESP32",
-      "problem": "Desperdício de água é recorrente em residências e pequenos negócios por falta de visibilidade do consumo em tempo real.",
-      "solution": "O ESP32 interpreta pulsos do sensor YF-S201 e envia leituras via HTTPS para uma API própria em FastAPI, Uvicorn, SQLAlchemy e PostgreSQL, com validação Pydantic, migração CSV-para-BD e dupla autenticação (JWT HS256 + bcrypt para usuários e API Keys de 30 dias para dispositivos).",
-      "result": "Protótipo funcional ponta a ponta publicado na Railway, com portal Wi-Fi em LittleFS, fila offline local e suíte de 14 testes unitários com pytest.",
+      "imageCaption": "Dashboard do PMCA com consumo acumulado, vazão atual, histórico e telemetria do ESP32.",
+      "problem": "O desperdício de água em residências e pequenos negócios costuma passar despercebido por falta de acompanhamento do consumo em tempo real.",
+      "solution": "Um ESP32 lê os pulsos do sensor YF-S201 e envia os dados via HTTPS para uma API em FastAPI, SQLAlchemy e PostgreSQL, com validação Pydantic, JWT HS256 com bcrypt para usuários e API Keys de 30 dias por dispositivo.",
+      "result": "Sistema funcional publicado na Railway, contando com portal de configuração Wi-Fi em LittleFS, fila local para quedas de conexão e 14 testes unitários com pytest.",
       "facts": [
-        { "label": "Hardware", "value": "ESP32, sensor YF-S201" },
-        { "label": "Backend", "value": "FastAPI, SQLAlchemy, Pydantic" },
-        { "label": "Dados", "value": "PostgreSQL (Railway)" },
-        { "label": "Segurança", "value": "HTTPS, JWT HS256, bcrypt, API Key" },
-        { "label": "Qualidade", "value": "14 testes unitários (pytest)" }
+        { "label": "Hardware", "value": "ESP32, YF-S201, LittleFS" },
+        { "label": "Backend", "value": "FastAPI, SQLAlchemy, PostgreSQL" },
+        { "label": "Segurança e Testes", "value": "HTTPS, JWT, API Key e 14 testes pytest" }
       ],
       "links": [
-        { "label": "Abrir aplicação", "url": "https://pmca-monitoramento-agua-production.up.railway.app/dashboard" },
+        { "label": "Abrir aplicação ↗", "url": "https://pmca-monitoramento-agua-production.up.railway.app/dashboard" },
         { "label": "Ver código", "url": "https://github.com/pyramdg/pmca-monitoramento-agua" }
       ]
     },
@@ -73,18 +71,18 @@
       "id": "registration-system",
       "number": "02",
       "category": ["backend"],
-      "kicker": "Backend Web · Arquitetura MVT",
+      "kicker": "Backend Web em Django (MVT)",
       "title": "Advanced Registration System",
       "image": "assets/cadastro-usuarios.png",
       "imageAlt": "Tela de cadastro de usuários do sistema em Django com validação de nome e idade",
-      "imageCaption": "Interface de cadastro do sistema — roteamento Django, validação de formulário e Bootstrap 5",
-      "problem": "Consolidar na prática a estrutura completa de uma aplicação web server-side, do ambiente virtual ao banco relacional.",
-      "solution": "Aplicação construída em Django (Python) seguindo o padrão MVT: roteamento de URLs, views, models ORM, validação de formulários e templates HTML estilizados com Bootstrap 5.",
-      "result": "Repositório público estruturado que serviu de base de engenharia para a organização de rotas e separação de responsabilidades aplicada depois no PMCA.",
+      "imageCaption": "Tela de cadastro de usuários com roteamento Django, validação de campos e Bootstrap 5.",
+      "problem": "Consolidar na prática o funcionamento completo de uma aplicação web server-side, da configuração do ambiente até a persistência em banco relacional.",
+      "solution": "Aplicação desenvolvida em Django seguindo a arquitetura MVT, com rotas, views, models via ORM, validação de formulários e templates estilizados com Bootstrap 5.",
+      "result": "Base sólida de organização de código, rotas e validação de dados que serviu de alicerce para o desenvolvimento posterior do backend do PMCA.",
       "facts": [
         { "label": "Framework", "value": "Django (Python)" },
         { "label": "Frontend", "value": "HTML5, Bootstrap 5" },
-        { "label": "Padrão", "value": "MVT, ORM, Form Validation" }
+        { "label": "Conceitos", "value": "MVT, ORM, Form Validation" }
       ],
       "links": [
         { "label": "Ver código", "url": "https://github.com/pyramdg/advanced_registration_system_project" }
@@ -94,13 +92,13 @@
       "id": "data-ml",
       "number": "03",
       "category": ["dados"],
-      "kicker": "Dados & Machine Learning · Prática Contínua",
-      "title": "Análise Exploratória & Modelagem Preditiva",
-      "problem": "Transformar dados brutos em modelos preditivos avaliados com métricas objetivas fora do ambiente acadêmico.",
-      "solution": "Manipulação, limpeza e EDA com pandas; regressão linear, classificadores lineares, árvores de decisão (RandomForest, XGBoost), aprendizado não supervisionado e detecção de anomalias com scikit-learn.",
-      "result": "10 cursos concluídos na trilha de Data Science do DataCamp, 1 projeto prático no DataLab e badge verificado Data Science Essentials With Python (Cisco).",
+      "kicker": "Ciência de Dados e Machine Learning",
+      "title": "Análise Exploratória e Modelagem Preditiva",
+      "problem": "Aplicar o ciclo completo de tratamento de dados e machine learning em conjuntos de dados reais fora do ambiente escolar.",
+      "solution": "Limpeza e análise exploratória (EDA) com pandas, além de modelos supervisionados (regressão, classificadores lineares, RandomForest e XGBoost), não supervisionados e detecção de anomalias com scikit-learn.",
+      "result": "10 cursos concluídos na trilha do DataCamp, 1 projeto prático entregue no DataLab e certificação Data Science Essentials With Python pela Cisco.",
       "facts": [
-        { "label": "Linguagem", "value": "Python, SQL (MySQL/PostgreSQL)" },
+        { "label": "Linguagens", "value": "Python, SQL (MySQL/PostgreSQL)" },
         { "label": "Bibliotecas", "value": "pandas, scikit-learn, XGBoost" },
         { "label": "Técnicas", "value": "EDA, Regressão, Árvores, Anomalias" }
       ],
@@ -112,36 +110,18 @@
       "id": "networking-security",
       "number": "04",
       "category": ["redes"],
-      "kicker": "Redes, Cibersegurança & Suporte · Cisco 210h",
-      "title": "Infraestrutura, Defesa de Rede & Suporte de TI",
-      "problem": "Garantir base sólida em redes, diagnóstico de hardware e resposta a ameaças para atuar em infraestrutura, suporte e segurança.",
-      "solution": "Formação prática na Cisco Networking Academy (IT Essentials 7, CCNA 1 e CyberOps Associate) somada às trilhas de Network Defense e Ethical Hacker: TCP/IP, modelo OSI, firewalls, controle de acesso, criptografia de chave pública e análise de vulnerabilidades.",
-      "result": "210 horas de formação técnica somadas a 5 badges verificados no Credly (2026) e conclusão do Técnico em TI na FIEB.",
+      "kicker": "Redes, Cibersegurança e Suporte",
+      "title": "Infraestrutura, Defesa de Rede e Suporte de TI",
+      "problem": "Construir base técnica consistente em redes, diagnóstico de hardware e defesa cibernética para atuar em suporte, infraestrutura ou segurança.",
+      "solution": "Formação prática na Cisco Networking Academy (IT Essentials 7, CCNA 1 e CyberOps Associate) somada às trilhas de Network Defense e Ethical Hacker: TCP/IP, modelo OSI, firewalls, controle de acesso e monitoramento de ameaças.",
+      "result": "210 horas de formação Cisco e 5 badges verificados no Credly em 2026, aplicados no suporte técnico e na segurança de projetos conectados.",
       "facts": [
         { "label": "Redes", "value": "TCP/IP, OSI, Switches, Roteadores" },
         { "label": "Segurança", "value": "Firewalls, CyberOps, Ethical Hacking" },
-        { "label": "Carga Horária", "value": "210h Cisco + 5 Badges Credly" }
+        { "label": "Certificações", "value": "210h Cisco e 5 Badges Credly" }
       ],
       "links": [
-        { "label": "Ver badges no Credly", "url": "https://www.credly.com/users/gilson-lourenco-da-silva" }
-      ]
-    },
-    {
-      "id": "portfolio-arch",
-      "number": "05",
-      "category": ["backend"],
-      "kicker": "Arquitetura Web & Fluxo com IA",
-      "title": "Portfólio Modular & Engenharia Assistida por IA",
-      "problem": "Eliminar arquivo HTML monolítico de ~330 KB com imagens Base64 duplicadas e CSS sobreposto, mantendo deploy zero-config no GitHub Pages.",
-      "solution": "Refatoração para arquitetura estática modular (HTML semântico, CSS dividido em tokens/layout/componentes, JS com tema, navegação mobile e filtros) e uso disciplinado de IA para revisão, testes (pytest) e documentação.",
-      "result": "Site leve, responsivo, acessível e fácil de evoluir para novos projetos como o encurtador-url (Docker + testes E2E).",
-      "facts": [
-        { "label": "Arquitetura", "value": "HTML5, CSS Modular, Vanilla JS" },
-        { "label": "Deploy", "value": "GitHub Pages" },
-        { "label": "Qualidade", "value": "Sem Base64 inline, A11y, Mobile Nav" }
-      ],
-      "links": [
-        { "label": "Ver código", "url": "https://github.com/pyramdg/portfolio" }
+        { "label": "Ver badges no Credly ↗", "url": "https://www.credly.com/users/gilson-lourenco-da-silva" }
       ]
     }
   ]
