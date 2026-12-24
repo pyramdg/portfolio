@@ -141,6 +141,7 @@
 }
 
 .case {
+  position: relative;
   --rx: 0deg;
   --ry: 0deg;
   padding: clamp(28px, 4.8vw, 56px);
@@ -165,28 +166,60 @@
   gap: 14px;
 }
 
-.case-status-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+.case-media {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.case-media .case-image {
+  margin-bottom: 0;
 }
 
 .sticker {
-  width: 48px;
-  height: 48px;
+  width: 56px;
+  height: 56px;
   object-fit: contain;
   flex-shrink: 0;
-  filter: drop-shadow(0 6px 14px rgba(5, 100, 168, 0.22));
+  filter: drop-shadow(0 10px 18px rgba(5, 100, 168, 0.28));
   transition: transform 0.28s var(--ease-spring);
+  pointer-events: auto;
+}
+
+.sticker-overlap {
+  position: absolute;
+  z-index: 4;
+  top: -20px;
+  right: -12px;
+  width: 68px;
+  height: 68px;
+  transform: rotate(8deg);
+}
+
+.sticker-overlap.sticker-bottom {
+  top: auto;
+  bottom: -18px;
+  right: -10px;
+  transform: rotate(-7deg);
+}
+
+.sticker-card-corner {
+  position: absolute;
+  z-index: 4;
+  top: -22px;
+  right: 22px;
+  width: 66px;
+  height: 66px;
+  transform: rotate(6deg);
 }
 
 .sticker:hover {
-  transform: rotate(-8deg) scale(1.16);
+  transform: rotate(-10deg) scale(1.16);
 }
 
 .sticker-lg {
-  width: 64px;
-  height: 64px;
+  width: 68px;
+  height: 68px;
+  transform: rotate(-6deg);
 }
 
 .contact-head {
@@ -620,6 +653,16 @@
   .skills-bento {
     grid-template-columns: 1fr;
     gap: 8px;
+  }
+}
+
+@media (max-width: 520px) {
+  .sticker-overlap,
+  .sticker-overlap.sticker-bottom,
+  .sticker-card-corner {
+    width: 52px;
+    height: 52px;
+    right: 6px;
   }
 }
 
