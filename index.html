@@ -129,8 +129,8 @@
             <div class="metric-label" data-i18n="metric2">Badges verificados no Credly em 2026</div>
           </div>
           <div class="metric-card">
-            <div class="metric-value">14</div>
-            <div class="metric-label" data-i18n="metric3">Testes unitários com pytest no PMCA</div>
+            <div class="metric-value">25</div>
+            <div class="metric-label" data-i18n="metric3">Testes automatizados na API do PMCA</div>
           </div>
           <div class="metric-card">
             <div class="metric-value">10+1</div>
@@ -190,8 +190,8 @@
                 <div class="case-no">01</div>
                 <div class="case-head-row">
                   <div>
-                    <div class="case-kicker" data-i18n="c1Kicker">Sistema IoT e Backend (TCC)</div>
-                    <h3 data-i18n="c1Title">PMCA: Plataforma de Monitoramento do Consumo de Água</h3>
+                    <div class="case-kicker" data-i18n="c1Kicker">Sistema IoT e Backend (TCC HidroControl)</div>
+                    <h3 data-i18n="c1Title">PMCA (HidroControl): Monitoramento de Vazão e Consumo de Água</h3>
                   </div>
                   <span class="status-pill"><span class="status-dot" aria-hidden="true"></span><span data-i18n="c1Status">Online na Railway</span></span>
                 </div>
@@ -212,18 +212,18 @@
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lblSolution">Solução</h4>
-                  <p data-i18n="c1Sol">Um ESP32 lê os pulsos do sensor YF-S201 e envia os dados via HTTPS para uma API em FastAPI, SQLAlchemy e PostgreSQL, com validação Pydantic, JWT HS256 com bcrypt para usuários e API Keys de 30 dias por dispositivo.</p>
+                  <p data-i18n="c1Sol">Um ESP32 lê os pulsos do sensor YF-S201 e envia JSON via HTTPS para uma API em FastAPI, SQLAlchemy e PostgreSQL, com validação Pydantic, senhas em PBKDF2-SHA256, JWT HS256, hash SHA-256 nas API Keys e idempotência por event_id.</p>
                 </div>
                 <div class="case-block">
                   <h4 data-i18n="lblResult">Resultado</h4>
-                  <p data-i18n="c1Res">Sistema funcional publicado na Railway, contando com portal de configuração Wi-Fi em LittleFS, fila local para quedas de conexão e 14 testes unitários com pytest.</p>
+                  <p data-i18n="c1Res">Protótipo funcional publicado na Railway, com portal Wi-Fi em LittleFS, fila offline de até 500 eventos, detecção online/offline e 25 testes automatizados nos fluxos da API.</p>
                 </div>
               </div>
 
               <div class="case-facts">
-                <div class="row"><span class="k">Hardware</span><span class="v">ESP32, YF-S201, LittleFS</span></div>
+                <div class="row"><span class="k">Hardware</span><span class="v">ESP32, YF-S201, LittleFS (500 eventos)</span></div>
                 <div class="row"><span class="k">Backend</span><span class="v">FastAPI, SQLAlchemy, PostgreSQL</span></div>
-                <div class="row"><span class="k" data-i18n="c1Fact3K">Segurança e Testes</span><span class="v" data-i18n="c1Fact3V">HTTPS, JWT, API Key e 14 testes pytest</span></div>
+                <div class="row"><span class="k" data-i18n="c1Fact3K">Segurança e Testes</span><span class="v" data-i18n="c1Fact3V">HTTPS/TLS, JWT, PBKDF2-SHA256 e 25 testes</span></div>
               </div>
               <div class="case-actions">
                 <a href="https://pmca-monitoramento-agua-production.up.railway.app/dashboard" target="_blank" rel="noopener noreferrer" class="case-link" data-i18n="c1LinkLive">Abrir aplicação ↗</a>
@@ -362,7 +362,7 @@
           <div class="skills-bento">
             <div class="skill-cell bento-wide">
               <h3 data-i18n="sk1Title">Backend e POO: Python, FastAPI e Django</h3>
-              <p data-i18n="sk1Desc">Python orientado a objetos, APIs com FastAPI e Django, SQLAlchemy, Pydantic, autenticação JWT HS256 com bcrypt, API Keys e testes automatizados com pytest.</p>
+              <p data-i18n="sk1Desc">Python orientado a objetos, APIs com FastAPI e Django, SQLAlchemy, Pydantic, autenticação JWT HS256 com PBKDF2-SHA256, API Keys e testes automatizados com pytest.</p>
             </div>
             <div class="skill-cell bento-side">
               <h3 data-i18n="sk2Title">IoT e Embarcados: ESP32 e Arduino</h3>
@@ -452,7 +452,7 @@
     </div>
   </div>
 
-  <script src="scripts/i18n.js?v=20261224" defer></script>
+  <script src="scripts/i18n.js?v=20261224c" defer></script>
   <script src="scripts/main.js?v=20261224" defer></script>
 </body>
 </html>

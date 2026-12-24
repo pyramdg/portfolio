@@ -49,18 +49,18 @@
       "id": "pmca",
       "number": "01",
       "category": ["backend", "iot", "dados"],
-      "kicker": "Sistema IoT e Backend (TCC)",
-      "title": "PMCA: Plataforma de Monitoramento do Consumo de Água",
+      "kicker": "Sistema IoT e Backend (TCC HidroControl)",
+      "title": "PMCA (HidroControl): Monitoramento de Vazão e Consumo de Água",
       "image": "assets/pmca-dashboard.jpg",
       "imageAlt": "Dashboard web do PMCA com consumo acumulado, vazão atual, média do dia e histórico de leituras do ESP32",
       "imageCaption": "Dashboard do PMCA com consumo acumulado, vazão atual, histórico e telemetria do ESP32.",
       "problem": "O desperdício de água em residências e pequenos negócios costuma passar despercebido por falta de acompanhamento do consumo em tempo real.",
-      "solution": "Um ESP32 lê os pulsos do sensor YF-S201 e envia os dados via HTTPS para uma API em FastAPI, SQLAlchemy e PostgreSQL, com validação Pydantic, JWT HS256 com bcrypt para usuários e API Keys de 30 dias por dispositivo.",
-      "result": "Sistema funcional publicado na Railway, contando com portal de configuração Wi-Fi em LittleFS, fila local para quedas de conexão e 14 testes unitários com pytest.",
+      "solution": "Um ESP32 lê os pulsos do sensor YF-S201 e envia JSON via HTTPS para uma API em FastAPI, SQLAlchemy e PostgreSQL, com validação Pydantic, senhas em PBKDF2-SHA256, JWT HS256, hash SHA-256 nas API Keys e idempotência por event_id.",
+      "result": "Protótipo funcional publicado na Railway, com portal Wi-Fi em LittleFS, fila offline de até 500 eventos, detecção online/offline e 25 testes automatizados nos fluxos da API.",
       "facts": [
-        { "label": "Hardware", "value": "ESP32, YF-S201, LittleFS" },
+        { "label": "Hardware", "value": "ESP32, YF-S201, LittleFS (500 eventos)" },
         { "label": "Backend", "value": "FastAPI, SQLAlchemy, PostgreSQL" },
-        { "label": "Segurança e Testes", "value": "HTTPS, JWT, API Key e 14 testes pytest" }
+        { "label": "Segurança e Testes", "value": "HTTPS/TLS, JWT, PBKDF2-SHA256 e 25 testes" }
       ],
       "links": [
         { "label": "Abrir aplicação ↗", "url": "https://pmca-monitoramento-agua-production.up.railway.app/dashboard" },
